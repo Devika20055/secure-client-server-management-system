@@ -1,0 +1,9 @@
+FINAL SECURITY MONITOR BEHAVIOR
+
+WRITE permission = READ + WRITE. Opening/reading is allowed and appears in File Permission & Activity with no Security Alert. Writing/editing/saving is allowed and appears with no Security Alert.
+
+READ permission = READ only. Opening/reading is allowed and appears with no Security Alert. Writing/editing/saving is denied, appears as WRITE DENIED, and creates a HIGH Security Alert.
+
+Security Alerts contain wrong client credentials (1st MEDIUM, 2nd MEDIUM, 3rd HIGH + BLOCKED) and denied WRITE/EDIT/DELETE on READ-only files (HIGH).
+
+Windows Event 4663 Accesses text is checked before AccessMask so composite READ masks are not mistaken for WRITE/DELETE.

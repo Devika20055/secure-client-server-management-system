@@ -1,0 +1,18 @@
+THREE-FILE DEMO PERMISSION MATRIX
+=================================
+WRITE includes READ. READ is read-only policy.
+
+CLIENT      Employee_Access.xlsx   Employee_Notes.docx   Monthly_Security_Report.pdf
+CLIENT-01   WRITE                  READ                  READ
+CLIENT-02   READ                   WRITE                 READ
+CLIENT-03   READ                   READ                  WRITE
+CLIENT-04   WRITE                  READ                  READ
+CLIENT-05   READ                   WRITE                 READ
+CLIENT-06   READ                   READ                  WRITE
+CLIENT-07   WRITE                  WRITE                 READ
+CLIENT-08   READ                   READ                  WRITE
+CLIENT-09   WRITE                  READ                  READ
+CLIENT-10   READ                   WRITE                 READ
+
+Important: this is server-side policy evaluation of detected audit events.
+It is not equivalent to Windows NTFS access-control enforcement. See START_HERE.txt.
